@@ -3,8 +3,8 @@
     "hi@hi.com": {
       "updates": [
         {
-          "version": "0.2.0",
-          "update_link": "https://mozilla.org"
+          "version": "0.1.9",
+          "update_link": "https://addons.mozilla.org/firefox/downloads/file/5385799/mydesktop_gifs-0.1.9.xpi"
         }
       ]
     }
