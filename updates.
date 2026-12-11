@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "hi@hi.com": {
+      "updates": [
+        {
+          "version": "0.1.9",
+          "update_link": "PASTE_THE_NEW_AMO_XPI_LINK_HERE"
+        }
+      ]
+    }
+  }
+}
